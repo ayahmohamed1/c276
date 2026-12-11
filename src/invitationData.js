@@ -1,6 +1,6 @@
 /**
  * =========================================================================
- * ملف بيانات وتفاصيل دعوة الخطوبة (بيانات العروسين زين ومريم)
+ * ملف بيانات وتفاصيل دعوة الزفاف
  * INVITATION CONFIGURATION FILE
  * =========================================================================
  * يمكنك تغيير أي صورة بكل سهولة إما:
@@ -39,14 +39,14 @@ export const INVITATION_DATA = {
   },
 
   // ترويسة الغلاف والظرف
-  envelopeHeader: "We're getting engaged",
+  envelopeHeader: "We're getting married",
 
   // الاسمان بالخط الإنجليزي المائل (مثل الصورة المرجعية تماماً)
   scriptNames: "Mohamed & Yosra",
 
   // ترويسة الدعوة
-  headerTitleEn: "THE engagement OF OUR CHILDREN",
-  headerTitleAr: "حفل خطوبة مبارك",
+  headerTitleEn: "THE WEDDING OF OUR CHILDREN",
+  headerTitleAr: "حفل زفاف مبارك",
 
   // بيانات العريس
   groom: {
@@ -70,14 +70,14 @@ export const INVITATION_DATA = {
     title: "PHOTO GALLERY",
     photos: [
       { id: 1, src: "/gallery1.jpg", fallback: "/couple.jpg", alt: "صورة العروسين الملكية" },
-      { id: 2, src: "/gallery_rings.jpg", fallback: "/gallery2.jpg", alt: "دبل وخواتم الخطوبة" },
+      { id: 2, src: "/gallery_rings.jpg", fallback: "/gallery2.jpg", alt: "دبل وخواتم الزفاف" },
     ],
     photoMainPortrait: "/gallery1.jpg",
   },
 
   // تفاصيل الموعد والوقت (العد التنازلي)
   schedule: {
-    headingEn: "THE ENGAGEMENT PARTY WILL TAKE PLACE AT:",
+    headingEn: "THE WEDDING RECEPTION WILL TAKE PLACE AT:",
     timeDisplay: "6:00 PM",
     dateDayName: "SATURDAY",
     dateDayNameAr: "السبت",

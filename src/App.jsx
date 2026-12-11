@@ -19,7 +19,7 @@ export default function App() {
 
   const galleryPhotos = INVITATION_DATA.gallery?.photos || [
     { id: 1, src: "/gallery1.jpg", fallback: "/couple.jpg", alt: "صورة العروسين الملكية" },
-    { id: 2, src: "/gallery_rings.jpg", fallback: "/gallery2.jpg", alt: "دبل وخواتم الخطوبة" }
+    { id: 2, src: "/gallery_rings.jpg", fallback: "/gallery2.jpg", alt: "دبل وخواتم الزفاف" }
   ];
 
   const handleNextPhoto = () => {
@@ -186,7 +186,7 @@ export default function App() {
           <div className="envelope-image-box" onClick={handleOpenEnvelope}>
             <img 
               src={INVITATION_DATA.images?.envelope || "/envelope.png"} 
-              alt="ظرف الخطوبة الملكي" 
+              alt="ظرف دعوة الزفاف" 
               className="envelope-img" 
               onError={(e) => {
                 if (!e.currentTarget.dataset.retried) {
@@ -207,7 +207,7 @@ export default function App() {
       {/* ====================================================== */}
       {/* SCREEN 2: THE ROYAL INVITATION CARD (FULLSCREEN)       */}
       {/* ====================================================== */}
-      <main className="invitation-fullscreen-container">
+      <main className={`invitation-fullscreen-container ${isOpened ? 'visible' : 'hidden'}`}>
         <article className="invitation-sheet">
 
           {/* SIDE LACE BORDERS */}
@@ -301,7 +301,7 @@ export default function App() {
                 <div className="collage-photo-card collage-small">
                   <img 
                     src={galleryPhotos[1]?.src || "/gallery_rings.jpg"} 
-                    alt={galleryPhotos[1]?.alt || "دبل وخواتم الخطوبة"} 
+                    alt={galleryPhotos[1]?.alt || "دبل وخواتم الزفاف"} 
                     onError={(e) => {
                       if (!e.currentTarget.dataset.retried && galleryPhotos[1]?.fallback) {
                         e.currentTarget.dataset.retried = "1";

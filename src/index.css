@@ -295,6 +295,14 @@ html, body {
   margin: 0;
 }
 
+.invitation-fullscreen-container.hidden {
+  visibility: hidden;
+}
+
+.invitation-fullscreen-container.visible {
+  visibility: visible;
+}
+
 .invitation-sheet {
   position: relative;
   width: 100%;
